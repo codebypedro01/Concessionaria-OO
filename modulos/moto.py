@@ -6,4 +6,4 @@ class Moto(Veiculo):
         self.categoria = categoria
 
     def __str__(self):
-        return f"Marca: {self.marca}\nModelo: {self.modelo}\nSituação do Veiculo: {"Ligado" if self._ligado else "Desligado"}\nCategoria: {self.categoria}"
+        return f"{super().__str__()}\nCategoria: {self.categoria}"

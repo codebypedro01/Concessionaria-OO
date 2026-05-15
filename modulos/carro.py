@@ -6,4 +6,4 @@ class Carro(Veiculo):
         self.qtd_portas = qtd_portas
 
     def __str__(self):
-        return f"Marca: {self.marca}\nModelo: {self.modelo}\nSituação do Veiculo: {"Ligado" if self._ligado else "Desligado"}\nQuantidade de portas: {self.qtd_portas}"
+        return f"{super().__str__()}\nQuantidade de portas: {self.qtd_portas}"
